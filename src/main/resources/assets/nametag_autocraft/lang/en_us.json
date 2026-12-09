@@ -1,0 +1,56 @@
+{
+  "key.category.nametag_autocraft.main": "Auto-Craft Name Tag",
+  "key.nametag_autocraft.toggle": "Toggle Auto-Craft Name Tag",
+  "key.nametag_autocraft.open_settings": "Open Auto-Craft Hub",
+
+  "screen.nametag_autocraft.title": "AUTO-CRAFT NAME TAG CONTROL HUB",
+  "tab.nametag_autocraft.general": "1. General & Timing",
+  "tab.nametag_autocraft.metals": "2. Materials",
+  "tab.nametag_autocraft.logistics": "3. Storage & Dock",
+  "tab.nametag_autocraft.keybinds": "4. Keybinds & HUD",
+
+  "button.nametag_autocraft.start": "▶ START",
+  "button.nametag_autocraft.stop": "■ STOP",
+  "button.nametag_autocraft.reset_counter": "Reset Counter (0)",
+  "button.nametag_autocraft.save": "Save & Close",
+  "button.nametag_autocraft.reset_default": "Reset Defaults",
+
+  "option.nametag_autocraft.turbo_mode": "Turbo Speed Mode: %s",
+  "option.nametag_autocraft.run_mode": "Run Mode: %s",
+  "mode.nametag_autocraft.craft_only": "Craft Only (Inventory)",
+  "mode.nametag_autocraft.full_afk": "Full AFK Cycle (Shulker Swap)",
+  "option.nametag_autocraft.target_count": "Target Count (0 = infinite)",
+  "option.nametag_autocraft.click_delay": "Slot Click Delay: %s ticks",
+  "option.nametag_autocraft.container_delay": "Container Open Delay: %s ticks",
+  "option.nametag_autocraft.jitter": "Random Jitter: %s ticks",
+  "option.nametag_autocraft.reserved_slots": "Reserved Empty Slots: %s",
+  "option.nametag_autocraft.stall_cycles": "Stop After Stall Cycles: %s",
+
+  "option.nametag_autocraft.use_iron": "Use Iron (Nugget & Ingot): %s",
+  "option.nametag_autocraft.use_gold": "Use Gold (Nugget & Ingot): %s",
+  "option.nametag_autocraft.use_copper": "Use Copper (Nugget & Ingot): %s",
+  "option.nametag_autocraft.metal_priority": "Metal Priority: %s",
+  "option.nametag_autocraft.auto_split": "Auto-Split Ingots to Nuggets: %s",
+  "option.nametag_autocraft.split_batch": "Ingots Per Split Batch: %s",
+
+  "option.nametag_autocraft.scan_radius": "Scan Radius: %s blocks",
+  "option.nametag_autocraft.auto_swap_shulker": "Auto Break & Swap Full Shulker: %s",
+  "button.nametag_autocraft.set_dock": "Set Output Shulker Dock",
+  "button.nametag_autocraft.set_empty_chest": "Set Empty Shulker Chest",
+  "button.nametag_autocraft.set_full_chest": "Set Full Shulker Storage Chest",
+  "button.nametag_autocraft.clear_positions": "Clear Saved Coordinates",
+
+  "option.nametag_autocraft.show_hud": "Show On-Screen HUD: %s",
+  "option.nametag_autocraft.hud_position": "HUD Position: %s",
+  "hud_pos.nametag_autocraft.top_left": "Top Left",
+  "hud_pos.nametag_autocraft.top_right": "Top Right",
+  "hud_pos.nametag_autocraft.bottom_left": "Bottom Left",
+  "option.nametag_autocraft.key_toggle": "Toggle Start / Stop Key",
+  "option.nametag_autocraft.key_settings": "Open Hub Settings Key",
+  "button.nametag_autocraft.press_key": "> Press any key... (ESC to cancel) <",
+
+  "state.nametag_autocraft.on": "§aON",
+  "state.nametag_autocraft.off": "§cOFF",
+  "state.nametag_autocraft.turbo_on": "§6§lON (MAX SPEED)",
+  "state.nametag_autocraft.turbo_off": "§bOFF (SAFE AFK)"
+}

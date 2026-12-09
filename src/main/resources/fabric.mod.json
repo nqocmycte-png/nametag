@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "nametag_autocraft",
+  "version": "5.1.0",
+  "name": "Auto-Craft Name Tag Hub",
+  "description": "Hub dieu hanh client-side tu dong craft Name Tag toc do cao (kieu v1), ho tro che do Sieu Toc (Turbo) va Treo Ngu An Toan, quan ly kho 5 block va thay Shulker day.",
+  "authors": [
+    "Quang Huy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.nametagautocraft.NameTagAutoCraftMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

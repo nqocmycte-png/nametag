@@ -1,0 +1,56 @@
+{
+  "key.category.nametag_autocraft.main": "Auto-Craft Name Tag",
+  "key.nametag_autocraft.toggle": "Bật / Tắt tự động craft Name Tag",
+  "key.nametag_autocraft.open_settings": "Mở Hub Cài Đặt Auto-Craft",
+
+  "screen.nametag_autocraft.title": "HUB ĐIỀU HÀNH AUTO-CRAFT NAME TAG",
+  "tab.nametag_autocraft.general": "1. Chung & Nhịp",
+  "tab.nametag_autocraft.metals": "2. Nguyên Liệu",
+  "tab.nametag_autocraft.logistics": "3. Kho & Bệ Shulker",
+  "tab.nametag_autocraft.keybinds": "4. Phím Tắt & HUD",
+
+  "button.nametag_autocraft.start": "▶ BẮT ĐẦU CHẠY",
+  "button.nametag_autocraft.stop": "■ DỪNG KHẨN CẤP",
+  "button.nametag_autocraft.reset_counter": "Đặt lại bộ đếm (0)",
+  "button.nametag_autocraft.save": "Lưu & Đóng",
+  "button.nametag_autocraft.reset_default": "Khôi phục mặc định",
+
+  "option.nametag_autocraft.turbo_mode": "Chế độ Siêu Tốc (Turbo): %s",
+  "option.nametag_autocraft.run_mode": "Chế độ hoạt động: %s",
+  "mode.nametag_autocraft.craft_only": "Chỉ Craft (Trên túi đồ)",
+  "mode.nametag_autocraft.full_afk": "Treo máy toàn phần (Thay Shulker)",
+  "option.nametag_autocraft.target_count": "Mục tiêu số lượng (0 = vô hạn)",
+  "option.nametag_autocraft.click_delay": "Độ trễ thao tác slot: %s tick",
+  "option.nametag_autocraft.container_delay": "Độ trễ mở rương/Shulker: %s tick",
+  "option.nametag_autocraft.jitter": "Độ lệch ngẫu nhiên: %s tick",
+  "option.nametag_autocraft.reserved_slots": "Ô trống tối thiểu giữ lại: %s ô",
+  "option.nametag_autocraft.stall_cycles": "Tự dừng nếu kẹt quá: %s chu kỳ",
+
+  "option.nametag_autocraft.use_iron": "Dùng Sắt (Hạt & Phôi): %s",
+  "option.nametag_autocraft.use_gold": "Dùng Vàng (Hạt & Phôi): %s",
+  "option.nametag_autocraft.use_copper": "Dùng Đồng (Hạt & Phôi): %s",
+  "option.nametag_autocraft.metal_priority": "Thứ tự ưu tiên: %s",
+  "option.nametag_autocraft.auto_split": "Tự tách phôi thành hạt: %s",
+  "option.nametag_autocraft.split_batch": "Số phôi tách mỗi mẻ: %s phôi",
+
+  "option.nametag_autocraft.scan_radius": "Bán kính quét kho: %s block",
+  "option.nametag_autocraft.auto_swap_shulker": "Tự đập & thay Shulker đầy: %s",
+  "button.nametag_autocraft.set_dock": "Gán Bệ Shulker Xuất Hàng",
+  "button.nametag_autocraft.set_empty_chest": "Gán Rương Shulker Rỗng",
+  "button.nametag_autocraft.set_full_chest": "Gán Rương Cất Shulker Đầy",
+  "button.nametag_autocraft.clear_positions": "Xóa toàn bộ tọa độ đã gán",
+
+  "option.nametag_autocraft.show_hud": "Hiển thị bảng HUD trên màn hình: %s",
+  "option.nametag_autocraft.hud_position": "Vị trí HUD: %s",
+  "hud_pos.nametag_autocraft.top_left": "Góc trên bên trái",
+  "hud_pos.nametag_autocraft.top_right": "Góc trên bên phải",
+  "hud_pos.nametag_autocraft.bottom_left": "Góc dưới bên trái",
+  "option.nametag_autocraft.key_toggle": "Phím Bật / Tắt chạy",
+  "option.nametag_autocraft.key_settings": "Phím mở Hub Cài Đặt",
+  "button.nametag_autocraft.press_key": "> Nhấn phím bất kỳ... (ESC để hủy) <",
+
+  "state.nametag_autocraft.on": "§aBẬT",
+  "state.nametag_autocraft.off": "§cTẮT",
+  "state.nametag_autocraft.turbo_on": "§6§lBẬT (HẾT GA)",
+  "state.nametag_autocraft.turbo_off": "§bTẮT (TREO NGỦ AN TOÀN)"
+}
